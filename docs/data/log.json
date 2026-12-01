@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-01T09:38:58+09:00",
+    "agent": "chief",
+    "state": "idle",
+    "message": "오늘 활동 없음 - 보고 생략"
+  },
+  {
     "time": "2026-11-30T12:07:42+09:00",
     "agent": "blog",
     "state": "waiting",
@@ -1192,11 +1198,5 @@
     "agent": "blog",
     "state": "working",
     "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-01T08:36:30+09:00",
-    "agent": "analyst",
-    "state": "idle",
-    "message": "어제 입력된 성과/피드백 없음 - 분석 생략"
   }
 ]
