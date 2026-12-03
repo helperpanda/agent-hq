@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-03T23:07:57+09:00",
+    "agent": "chief",
+    "state": "done",
+    "message": "일일 보고(수동) 취합 완료"
+  },
+  {
+    "time": "2026-12-03T23:07:47+09:00",
+    "agent": "chief",
+    "state": "working",
+    "message": "일일 보고 작성 중(수동)"
+  },
+  {
+    "time": "2026-12-03T23:07:40+09:00",
+    "agent": "chief",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-03T02:14:47+09:00",
     "agent": "blog",
     "state": "waiting",
@@ -1180,23 +1198,5 @@
     "agent": "blog",
     "state": "working",
     "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-03T11:34:06+09:00",
-    "agent": "analyst",
-    "state": "idle",
-    "message": "어제 입력된 성과/피드백 없음 - 분석 생략"
-  },
-  {
-    "time": "2026-11-03T06:03:41+09:00",
-    "agent": "chief",
-    "state": "idle",
-    "message": "오늘 활동 없음 - 보고 생략"
-  },
-  {
-    "time": "2026-11-02T10:13:19+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 일본 면세 11/1 사후환급 변경 안내"
   }
 ]
