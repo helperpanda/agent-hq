@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-05T05:04:11+09:00",
+    "agent": "chief",
+    "state": "idle",
+    "message": "오늘 활동 없음 - 보고 생략"
+  },
+  {
     "time": "2026-12-04T19:54:42+09:00",
     "agent": "blog",
     "state": "waiting",
@@ -1192,11 +1198,5 @@
     "agent": "scout",
     "state": "waiting",
     "message": "X 썰 초안 6개 확인 대기"
-  },
-  {
-    "time": "2026-11-04T10:51:58+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: K-세일페스타 2026 기간·분야별 할인 일정"
   }
 ]

@@ -1,8 +1,8 @@
 {
   "chief": {
-    "state": "done",
-    "message": "일일 보고(수동) 취합 완료",
-    "updated": "2026-12-03T23:07:57+09:00"
+    "state": "idle",
+    "message": "오늘 활동 없음 - 보고 생략",
+    "updated": "2026-12-05T05:04:11+09:00"
   },
   "analyst": {
     "state": "idle",
