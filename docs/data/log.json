@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-06T11:57:13+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 겨울철 전기장판·전기난로 화재 예방 수칙"
+  },
+  {
+    "time": "2026-12-06T11:56:02+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-06T11:55:57+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-06T10:51:41+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "scout",
     "state": "waiting",
     "message": "X 초안 6개 승인 대기"
-  },
-  {
-    "time": "2026-11-05T19:19:50+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "썰 초안 쓰는 중"
-  },
-  {
-    "time": "2026-11-05T19:19:44+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-05T10:58:42+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 근로장려금 기한 후 신청 11/30"
   }
 ]
