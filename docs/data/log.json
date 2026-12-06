@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-07T03:58:18+09:00",
+    "agent": "analyst",
+    "state": "idle",
+    "message": "성과 데이터 0/5건 - 쌓이는 중 (실행 생략)"
+  },
+  {
     "time": "2026-12-06T11:57:13+09:00",
     "agent": "blog",
     "state": "waiting",
@@ -1192,11 +1198,5 @@
     "agent": "chief",
     "state": "idle",
     "message": "오늘 활동 없음 - 보고 생략"
-  },
-  {
-    "time": "2026-11-05T19:21:09+09:00",
-    "agent": "scout",
-    "state": "waiting",
-    "message": "X 초안 6개 승인 대기"
   }
 ]
