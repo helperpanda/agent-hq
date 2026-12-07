@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-07T11:59:23+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 문화누리카드 잔액 12/31 소멸·확인법"
+  },
+  {
+    "time": "2026-12-07T11:58:32+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-07T11:58:27+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-07T11:01:12+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "scout",
     "state": "working",
     "message": "썰 초안 쓰는 중"
-  },
-  {
-    "time": "2026-11-06T19:27:06+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-06T10:59:14+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 입동 주말 겨울 준비 체크리스트"
-  },
-  {
-    "time": "2026-11-06T10:58:13+09:00",
-    "agent": "blog",
-    "state": "working",
-    "message": "오늘 트렌드 보는 중"
   }
 ]
