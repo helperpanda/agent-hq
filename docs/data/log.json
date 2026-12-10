@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-10T19:08:39+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 종부세 12/15 마감·분납·납부유예 정리"
+  },
+  {
+    "time": "2026-12-10T19:07:29+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-10T19:07:24+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-10T17:59:16+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1178,24 +1196,6 @@
   {
     "time": "2026-11-08T18:51:30+09:00",
     "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-08T10:02:06+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 미신고 숙박업소 중개 제한 11/12 시행"
-  },
-  {
-    "time": "2026-11-08T10:01:04+09:00",
-    "agent": "blog",
-    "state": "working",
-    "message": "오늘 트렌드 보는 중"
-  },
-  {
-    "time": "2026-11-08T10:00:57+09:00",
-    "agent": "blog",
     "state": "working",
     "message": "자동 실행 시작"
   }
