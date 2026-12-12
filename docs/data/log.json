@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-12T20:42:02+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 겨울철 자동차 관리 체크리스트"
+  },
+  {
+    "time": "2026-12-12T20:41:05+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-12T20:41:00+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-12T19:42:37+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1178,24 +1196,6 @@
   {
     "time": "2026-11-09T19:54:02+09:00",
     "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-09T10:23:57+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 기상청 중기예보 5km 개편"
-  },
-  {
-    "time": "2026-11-09T10:23:01+09:00",
-    "agent": "blog",
-    "state": "working",
-    "message": "오늘 트렌드 보는 중"
-  },
-  {
-    "time": "2026-11-09T10:22:53+09:00",
-    "agent": "blog",
     "state": "working",
     "message": "자동 실행 시작"
   }
