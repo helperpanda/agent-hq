@@ -10,9 +10,9 @@
     "updated": "2026-12-16T00:04:05+09:00"
   },
   "blog": {
-    "state": "error",
-    "message": "자동 실행 실패 (Actions 로그 확인)",
-    "updated": "2026-12-14T18:50:17+09:00"
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 청약통장 소득공제 조건",
+    "updated": "2026-12-16T00:55:18+09:00"
   },
   "scout": {
     "state": "waiting",
