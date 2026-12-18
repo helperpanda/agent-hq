@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-18T10:12:10+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 신용카드 소득공제 25% 문턱·결제수단별 공제율"
+  },
+  {
+    "time": "2026-12-18T10:11:14+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-18T10:11:10+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-18T08:47:02+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "scout",
     "state": "waiting",
     "message": "X 초안 6개 승인 대기"
-  },
-  {
-    "time": "2026-11-13T19:30:26+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "썰 초안 쓰는 중"
-  },
-  {
-    "time": "2026-11-13T19:30:17+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-13T11:21:23+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 종부세 납부기간·분납 기준"
   }
 ]
