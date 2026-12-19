@@ -1,5 +1,12 @@
 [
   {
+    "id": "blog/2026-12-19",
+    "division": "blog",
+    "date": "2026-12-19",
+    "files": 13,
+    "url": "https://github.com/helperpanda/agent-hq-data/tree/main/outbox/blog/2026-12-19"
+  },
+  {
     "id": "blog/2026-12-18",
     "division": "blog",
     "date": "2026-12-18",
