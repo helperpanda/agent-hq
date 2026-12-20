@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-20T09:24:17+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 자동차세 2기분 12/31 납부 정리"
+  },
+  {
+    "time": "2026-12-20T09:23:07+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-20T09:23:02+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-20T08:21:39+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "analyst",
     "state": "idle",
     "message": "어제 입력된 성과/피드백 없음 - 분석 생략"
-  },
-  {
-    "time": "2026-11-15T02:27:49+09:00",
-    "agent": "chief",
-    "state": "idle",
-    "message": "오늘 활동 없음 - 보고 생략"
-  },
-  {
-    "time": "2026-11-14T18:49:15+09:00",
-    "agent": "scout",
-    "state": "waiting",
-    "message": "X 초안 6개 승인 대기"
-  },
-  {
-    "time": "2026-11-14T18:48:02+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "썰 초안 쓰는 중"
   }
 ]
