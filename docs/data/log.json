@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-21T09:54:04+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 2026 연말정산 달라진 점"
+  },
+  {
+    "time": "2026-12-21T09:53:07+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-21T09:53:03+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-21T08:46:58+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "analyst",
     "state": "idle",
     "message": "성과 데이터 0/5건 - 쌓이는 중 (실행 생략)"
-  },
-  {
-    "time": "2026-11-15T19:24:53+09:00",
-    "agent": "scout",
-    "state": "waiting",
-    "message": "X 초안 6개 승인 대기 (커튼/회의록/기념일/TF방/퇴사이불/중고태블릿)"
-  },
-  {
-    "time": "2026-11-15T19:23:15+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "썰 초안 쓰는 중"
-  },
-  {
-    "time": "2026-11-15T19:23:09+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
   }
 ]
