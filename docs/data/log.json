@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-22T12:00:46+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 운전면허 갱신 12/31 마감"
+  },
+  {
+    "time": "2026-12-22T11:58:53+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-22T11:58:48+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-22T11:19:51+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "blog",
     "state": "working",
     "message": "오늘 트렌드 보는 중"
-  },
-  {
-    "time": "2026-11-16T10:31:51+09:00",
-    "agent": "blog",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-16T09:14:35+09:00",
-    "agent": "analyst",
-    "state": "idle",
-    "message": "어제 입력된 성과/피드백 없음 - 분석 생략"
-  },
-  {
-    "time": "2026-11-16T04:16:14+09:00",
-    "agent": "chief",
-    "state": "idle",
-    "message": "성과 데이터 0/5건 - 쌓이는 중 (실행 생략)"
   }
 ]
