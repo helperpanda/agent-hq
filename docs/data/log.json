@@ -1,5 +1,11 @@
 [
   {
+    "time": "2026-12-23T03:29:57+09:00",
+    "agent": "chief",
+    "state": "idle",
+    "message": "오늘 활동 없음 - 보고 생략"
+  },
+  {
     "time": "2026-12-22T12:00:46+09:00",
     "agent": "blog",
     "state": "waiting",
@@ -1192,11 +1198,5 @@
     "agent": "blog",
     "state": "waiting",
     "message": "원고 1편 발행 대기: 청년문화예술패스 2차 신청(11/30 마감)"
-  },
-  {
-    "time": "2026-11-16T10:31:56+09:00",
-    "agent": "blog",
-    "state": "working",
-    "message": "오늘 트렌드 보는 중"
   }
 ]
