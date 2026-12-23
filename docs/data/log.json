@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-23T10:59:03+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 항공 마일리지 12/31 소멸 확인법"
+  },
+  {
+    "time": "2026-12-23T10:56:21+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-23T10:56:16+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-23T09:39:58+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1180,23 +1198,5 @@
     "agent": "chief",
     "state": "idle",
     "message": "오늘 활동 없음 - 보고 생략"
-  },
-  {
-    "time": "2026-11-16T19:38:45+09:00",
-    "agent": "scout",
-    "state": "waiting",
-    "message": "X 초안 6개 승인 대기"
-  },
-  {
-    "time": "2026-11-16T19:37:26+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "썰 초안 쓰는 중"
-  },
-  {
-    "time": "2026-11-16T19:37:20+09:00",
-    "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
   }
 ]
