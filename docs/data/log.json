@@ -1,5 +1,23 @@
 [
   {
+    "time": "2026-12-24T11:13:30+09:00",
+    "agent": "blog",
+    "state": "waiting",
+    "message": "원고 1편 발행 대기: 2027년 공휴일·연휴 총정리"
+  },
+  {
+    "time": "2026-12-24T11:11:07+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "오늘 트렌드 보는 중"
+  },
+  {
+    "time": "2026-12-24T11:11:03+09:00",
+    "agent": "blog",
+    "state": "working",
+    "message": "자동 실행 시작"
+  },
+  {
     "time": "2026-12-24T09:40:37+09:00",
     "agent": "analyst",
     "state": "idle",
@@ -1178,24 +1196,6 @@
   {
     "time": "2026-11-17T20:28:01+09:00",
     "agent": "scout",
-    "state": "working",
-    "message": "자동 실행 시작"
-  },
-  {
-    "time": "2026-11-17T13:18:49+09:00",
-    "agent": "blog",
-    "state": "waiting",
-    "message": "원고 1편 발행 대기: 에너지바우처 겨울 사용법·12/31 신청"
-  },
-  {
-    "time": "2026-11-17T13:17:45+09:00",
-    "agent": "blog",
-    "state": "working",
-    "message": "오늘 트렌드 보는 중"
-  },
-  {
-    "time": "2026-11-17T13:17:41+09:00",
-    "agent": "blog",
     "state": "working",
     "message": "자동 실행 시작"
   }
